@@ -1,0 +1,10 @@
+.information {
+  border: 1px solid black;
+  width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.titles {
+  text-decoration: underline;
+}

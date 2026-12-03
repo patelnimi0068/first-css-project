@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* disply-flex */
+
+.main-box{
+    display: flex;
+    margin-top: 30px;
+    gap: 30px;
+    
+  
+}
+.box1{
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+    border: 1px solid black;
+}
+.box2{
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    border: 1 px solid black;
+}
+.box3{
+    width: 200px;
+    height: 200px;
+    background-color: greenyellow;
+    border: 1 px solid black;
+}
+
+
+/* justify-contact: flex-end; */
+.main-box1{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+    gap: 30px;
+    
+  
+}
+
+/* justify-contact : center */
+.main-box2{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+   
+    
+  
+}
+/* justifly-concat : space- between */
+
+
+.main-box3{
+    display: flex;
+    justify-content:space-between;
+    margin-top: 30px;
+   
+    
+  
+}
+
+
+/* justify-conact: space-around */
+.main-box4{
+    display: flex;
+    justify-content:space-around;
+    margin-top: 30px;
+   
+    
+  
+}
+
+/* justify-conact: space-evely */
+
+.main-box5{
+    display: flex;
+    justify-content:space-evenly;
+    margin-top: 30px;
+}
+
+/* agline-item: center */
+
+.teas{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.tra{
+    width: 100px;
+    height: 100px;
+    background-color: palegreen;
+    color: #ffff;
+}
+.tra1{
+    width: 100px;
+    height: 100px;
+    background-color: maroon;
+    color: #ffff;
+}
+.tra2{
+    width: 100px;
+    height: 100px;
+    background-color: khaki;
+    color: #ffff;
+}
+
+
+/* align-item flex end */
+.teas1{
+     display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 100vh;
+    
+   
+}
+
