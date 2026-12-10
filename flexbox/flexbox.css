@@ -5,7 +5,9 @@
 }
 .container{
     max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
+    padding: 0 15px;
 }
 /* disply-flex */
 
@@ -26,13 +28,13 @@
     width: 200px;
     height: 200px;
     background-color: aquamarine;
-    border: 1 px solid black;
+    border: 1px solid black;
 }
 .box3{
     width: 200px;
     height: 200px;
     background-color: greenyellow;
-    border: 1 px solid black;
+    border: 1px solid black;
 }
 
 
