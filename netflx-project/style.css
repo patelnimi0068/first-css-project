@@ -4,12 +4,16 @@
     box-sizing: border-box;
     font-family: sans-serif;
 }
+.container{
+    max-width: 1400px;
+    margin: 0 auto;
+}
 
 .hero{
   background-repeat: no-repeat;
   background-size: cover;
     width: 100%;
-    height: 500px;
+    height: 600px;
     background-image:
     linear-gradient(
         to right,
@@ -108,4 +112,203 @@ transform: rotate(50deg);
     border-top: 5px;
     border-radius:50%;
     height: 30px;
+}
+
+.main-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.email-input {
+    width: 400px;
+    padding: 16px;
+    background: rgba(30, 30, 30, 0.7);
+    border: 1px solid #777;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.get{
+    border:1PX solid black;
+    border: none;
+    border-radius: 8px;
+    background-color: #e50914;
+    color: #ffff;
+    padding: 12px 35px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: ease 3.4s;
+}
+.get:hover{
+    background-color: #B20710;
+    transform: rotate(30deg);
+   
+}
+
+
+/* section-2 */
+.movie-bar{
+  background-color: #000000;
+  
+}
+.movie-bar h1{
+    font-size: 20px;
+    color: wheat;
+    padding: 10px 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+}
+.movie-all {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+ 
+   
+}
+.cinema-one{
+     position: relative;
+}
+
+.mvoie-image{
+    width: 233px;
+    height: 300px;
+    border-radius: 10px;
+  transition: all 0.5s ease;
+ 
+}
+.mvoie-image:hover{
+    transform: scale(1.1);
+}
+.value{
+    color: #ffff;
+    font-size: 119px;
+    position: absolute;
+    bottom: 14px;
+    left: -12px;
+
+
+}
+.mark{
+    color: #000000;
+   
+}
+
+
+
+
+
+/* section-3 */
+
+
+.reson {
+    background-color: #000;
+    padding: 30px 0;
+}
+
+.title-reson {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.reason-all {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.Reason-box {
+    border-radius: 18px;
+    padding: 25px 18px;
+    color: white;
+
+    background: linear-gradient(
+        to bottom,
+        #1b1935 0%,
+        #201426 50%,
+        #1d101a 100%
+    );
+
+    min-height: 365px;
+
+    display: flex;
+    flex-direction: column;
+  
+     transition: transform 0.4s ease;
+}
+.Reason-box:hover{
+  
+        transform: scale(1.05);
+
+}
+.Reason-box h3 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.Reason-box p {
+    color: #b8b8c5;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.com-img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    align-self: flex-end;
+    margin-top: auto;
+}
+
+
+
+
+/* section-4 */
+.Frequ {
+    background-color: #000;
+    padding: 30px 0;
+}
+
+.freq-title {
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.freq-box {
+    width: 100%;
+    background-color: #2d2d2d;
+    min-height: 80px;
+    padding: 20px 25px;
+    margin-bottom: 8px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.freq-box:hover {
+    background-color: #414141;
+}
+
+.fre-b {
+    color: #fff;
+    font-size: 22px;
+}
+
+.icon {
+    color: #fff;
+    font-size: 40px;
+    font-weight: 200;
 }
